@@ -6,6 +6,18 @@ see each other's messages and typing state instantly — no polling, no refresh.
 
 Built for the WebSockets & Real-Time Bidirectional Data Pipelines sprint (Track B).
 
+**Live**: [live-chat-rooms.vercel.app](https://live-chat-rooms.vercel.app) · **API**: [live-chat-rooms.onrender.com](https://live-chat-rooms.onrender.com)
+
+## Screenshots
+
+| Callsign + frequency select | Live broadcast |
+|---|---|
+| ![Gate screen](docs/gate-screen.png) | ![Broadcast](docs/chat-broadcast.png) |
+
+| Room isolation (Tech Support) | Two clients, side by side |
+|---|---|
+| ![Room isolation](docs/room-isolation.png) | ![Side by side](docs/side-by-side.png) |
+
 ## Stack
 
 - **Server**: Node.js, Express, Socket.io (`server/`)
