@@ -1,0 +1,42 @@
+:root {
+  --ink: #12151b;
+  --panel: #191d26;
+  --panel-raised: #1f2430;
+  --line: #2a3040;
+  --paper: #e9e6dd;
+  --muted: #8891a3;
+  --amber: #ffb84d;
+  --teal: #4fd1c5;
+  --danger: #e2555b;
+
+  --font-display: "Space Grotesk", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--ink);
+  color: var(--paper);
+  font-family: var(--font-mono);
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input {
+  font-family: inherit;
+}
+
+::selection {
+  background: var(--amber);
+  color: var(--ink);
+}
