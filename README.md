@@ -54,4 +54,5 @@ see each other's messages and typing state instantly — no polling, no refresh.
 - Message text is capped at 1000 chars server-side as basic input hygiene.
 
 **Live**: [live-chat-rooms.vercel.app](https://live-chat-rooms.vercel.app)
+
 **API**: [live-chat-rooms.onrender.com](https://live-chat-rooms.onrender.com)
